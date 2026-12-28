@@ -1,0 +1,8 @@
+# Local configuration with store identifiers (secret)
+config.local.json
+
+# Local state and price history
+data/
+
+__pycache__/
+*.pyc
